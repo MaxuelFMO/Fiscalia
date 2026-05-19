@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body { @apply bg-gray-50 font-sans text-gray-700 antialiased leading-relaxed; }
+  h1 { @apply text-xl font-semibold text-gray-900 tracking-tight; }
+  h2 { @apply text-base font-medium text-gray-800; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-4 py-2 rounded-lg text-sm font-medium
+           hover:bg-primary-light active:scale-[0.98] transition-all duration-150;
+  }
+  .btn-ghost {
+    @apply bg-transparent text-gray-500 px-3 py-2 rounded-lg text-sm
+           hover:bg-gray-100 hover:text-gray-700 active:scale-[0.98] transition-all duration-150;
+  }
+  .btn-danger {
+    @apply bg-red-600 text-white px-4 py-2 rounded-lg text-sm font-medium
+           hover:bg-red-700 active:scale-[0.98] transition-all duration-150;
+  }
+  .btn-warning {
+    @apply bg-amber-500 text-white px-4 py-2 rounded-lg text-sm font-medium
+           hover:bg-amber-600 active:scale-[0.98] transition-all duration-150;
+  }
+  .btn-success {
+    @apply bg-emerald-600 text-white px-4 py-2 rounded-lg text-sm font-medium
+           hover:bg-emerald-700 active:scale-[0.98] transition-all duration-150;
+  }
+  .card {
+    @apply bg-white rounded-lg border border-gray-100 p-4;
+  }
+  .input {
+    @apply w-full border-0 border-b border-gray-200 bg-transparent px-0 py-2 text-sm
+           focus:outline-none focus:border-primary focus:ring-0
+           transition-all duration-150 placeholder:text-gray-400;
+  }
+  .table-header  { @apply bg-gray-50 text-gray-500 text-xs font-medium uppercase tracking-wider px-4 py-3 text-left; }
+  .table-cell    { @apply px-4 py-3 text-sm; }
+  .sidebar-link  {
+    @apply flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium
+           text-gray-500 hover:bg-gray-100 hover:text-gray-900 transition-all duration-150 cursor-pointer;
+  }
+  .sidebar-link.active { @apply bg-gray-100 text-gray-900; }
+
+  /* Badge de estado archivo */
+  .badge {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+  .badge-archivo   { @apply bg-blue-50 text-blue-700; }
+  .badge-prestado  { @apply bg-amber-50 text-amber-700; }
+  .badge-devuelto  { @apply bg-emerald-50 text-emerald-700; }
+  .badge-desarchivado { @apply bg-purple-50 text-purple-700; }
+
+  /* Alertas de plazo */
+  .alerta-green  { @apply text-emerald-600 font-medium; }
+  .alerta-yellow { @apply text-amber-600 font-medium; }
+  .alerta-red    { @apply text-red-600 font-medium; }
+  .alerta-gray   { @apply text-gray-400; }
+
+  /* Modal */
+  .modal-overlay {
+    @apply fixed inset-0 bg-black/30 flex items-center justify-center z-50 p-4;
+  }
+  .modal-content {
+    @apply bg-white rounded-xl border border-gray-100 w-full max-w-lg p-6 max-h-[90vh] overflow-y-auto shadow-xl;
+  }
+  .modal-content-wide {
+    @apply bg-white rounded-xl border border-gray-100 w-full max-w-2xl p-6 max-h-[90vh] overflow-y-auto shadow-xl;
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "sistema-carpetas-fiscales",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema de Gestión de Carpetas Fiscales",
+  "scripts": {
+    "dev": "concurrently \"node --watch backend/index.js\" \"npm run dev --prefix frontend\"",
+    "start": "node backend/index.js",
+    "server": "node --watch backend/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "exceljs": "^4.4.0",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "node-cron": "^3.0.3",
+    "node-sqlite3-wasm": "^0.8.12",
+    "nodemailer": "^8.0.7",
+    "pdfkit": "^0.14.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
